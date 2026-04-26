@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F4C75;
+  --color-primary-light: #1a5a8a;
+  --color-accent: #0D9488;
+  --color-accent-light: #14b8a6;
+  --color-charcoal: #1e2939;
+  --color-muted: #64748b;
+  --color-light-bg: #f8fafc;
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #0D9488;
+  color: white;
+}
